@@ -1,0 +1,33 @@
+:root {
+--color-primary: #4CAF50;
+--color-bg: #f8fafc;
+--color-text: #1e203b;
+--space: 16px;
+}
+
+body {
+    margin: 0;
+    font-family: system-ui, sans-serif;
+    background: var(--color-bg);
+    color: var(--color-text);
+}
+
+.container {
+    max-width: 800px;
+    margin: 0 auto;
+    padding: var(--space);
+}
+
+.field {
+    display: flex;
+    flex-direction: column;
+    margin-bottom: var(--space);
+}
+
+button {
+    background-color: var(--color-primary);
+    color: white;
+    border: none;
+    padding: 10px 20px;
+    cursor: pointer;
+}
