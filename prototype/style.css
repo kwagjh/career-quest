@@ -31,3 +31,31 @@ button {
     padding: 10px 20px;
     cursor: pointer;
 }
+
+.card-list {
+    display: flex;
+    flex-wrap: wrap;     
+    gap: var(--space);           
+}
+
+.quest-card {
+    flex: 1 1 250px;      
+    background: white;
+    padding: var(--space);
+    border-radius: 8px;
+    box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+}
+.xp-track {
+    height: 12px;
+    background: #e2e8f0;
+    border-radius: 6px;
+    overflow: hidden;
+    margin-bottom: var(--space);
+  }
+  
+  .xp-fill {
+    height: 100%;
+    width: 0%;
+    background: var(--color-primary);
+    transition: width 0.3s;
+  }
