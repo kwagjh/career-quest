@@ -6,6 +6,7 @@
     "test": "vitest run",
     "typecheck": "tsc --noEmit"
   },
+  "type": "module",
   "keywords": [],
   "author": "",
   "license": "ISC",
