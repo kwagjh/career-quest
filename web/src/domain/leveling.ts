@@ -32,16 +32,20 @@ export function xpToNextLevel(xp: number): number {
  * - 시각(completedAt)을 외부에서 주입받아 동일 입력에 항상 동일 출력을 보장하는 순수 함수
  */
 export function applyQuestCompletion(
-  character: Character,
-  quest: Quest,
-  completedAt: string
-): Character {
-  assertValidXp(character.totalXp, "캐릭터 누적 XP");
-  assertValidXp(quest.xp, "퀘스트 XP");
-
-  return {
-    ...character,
-    totalXp: character.totalXp + quest.xp,
-    updatedAt: completedAt,
-  };
-}
+    character: Character,
+    quest: Quest,
+    completedAt: string
+  ): Character {
+    if (!Number.isInteger(character.totalXp)) {
+      throw new Error("캐릭터 누적 XP는 정수여야 합니다.");
+    }
+    if (!Number.isInteger(quest.xp) || quest.xp < 1) {
+      throw new Error("퀘스트 XP는 1 이상의 정수여야 합니다.");
+    }
+  
+    return {
+      ...character,
+      totalXp: character.totalXp + quest.xp,
+      updatedAt: completedAt,
+    };
+  }

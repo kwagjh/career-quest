@@ -102,4 +102,10 @@ describe("applyQuestCompletion", () => {
     expect(initialCharacter.updatedAt).toBe("2026-12-02T14:00:00Z");
     expect(updatedCharacter).not.toBe(initialCharacter);
   });
+  it("7. XP가 0인 퀘스트는 거부한다", () => {
+    const zeroQuest: Quest = { ...questA, xp: 0 };
+    expect(() =>
+      applyQuestCompletion(initialCharacter, zeroQuest, "2026-12-02T15:00:00Z")
+    ). toThrow();
+  });
 });

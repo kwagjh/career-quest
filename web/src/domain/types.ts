@@ -1,7 +1,6 @@
 export type QuestDifficulty = 1 | 2 | 3 | 4 | 5;
 export type QuestCategory = "certificate" | "project" | "study" | "career";
 export type VerificationType = "self" | "quiz" | "certificate";
-export type XpEventReason = "QUEST_COMPLETED" | "QUEST_CANCELLED" | "MANUAL_ADJUST";
 
 export type User = {
   id: string;
@@ -36,12 +35,24 @@ export type Character = {
   updatedAt: string;
 };
 
-export type XpEvent = {
+type XpEventBase = {
   id: string;
   userId: string;
-  questId?: string;
+  sequence: number;
   deltaXp: number;
   balanceAfter: number;
-  reason: XpEventReason;
   createdAt: string;
 };
+
+type QuestXpEvent = XpEventBase & {
+  reason: "QUEST_COMPLETED" | "QUEST_CANCELLED";
+  questId: string;
+};
+
+type ManualXpEvent = XpEventBase & {
+  reason: "MANUAL_ADJUST";
+  questId?: never;
+};
+
+export type XpEvent = QuestXpEvent | ManualXpEvent;
+export type XpEventReason = XpEvent["reason"];
