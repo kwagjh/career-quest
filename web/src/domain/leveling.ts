@@ -16,7 +16,7 @@ function assertValidXp(value: number, fieldName: string): void {
  */
 export function calculateLevel(xp: number): number {
   assertValidXp(xp, "XP");
-  return Math.floor(xp / XP_PER_LEVEL) ;
+  return Math.floor(xp / XP_PER_LEVEL) +1;
 }
 
 /**
