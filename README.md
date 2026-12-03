@@ -1,6 +1,8 @@
 # Career Quest
+
 [![CI](https://github.com/kwagjh/career-quest/actions/workflows/ci.yml/badge.svg?branch=main)](https://github.com/kwagjh/career-quest/actions/workflows/ci.yml)
-목표와 역량에 맞춘 퀘스트를 수행하며 캐릭터를 성장시키는 자기계발 RPG 앱 -- 수정 A
+
+목표와 역량에 맞춘 퀘스트를 수행하며 캐릭터를 성장시키는 자기계발 RPG 앱 
 
 ## 상태
 🚧 개발 중 (2026-11-27 시작, 20일 부트캠프 프로젝트)
