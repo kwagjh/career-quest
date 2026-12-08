@@ -14,3 +14,14 @@ main {
   margin: 0 auto;
   padding: 24px 16px;
 }
+
+.xp-bar {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.xp-bar progress {
+  flex: 1;
+  height: 16px;
+}
