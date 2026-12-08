@@ -1,6 +1,6 @@
 import type { Character, Quest } from "./types.js";
 
-const XP_PER_LEVEL = 100;
+export const XP_PER_LEVEL = 100;
 
 /**
  * 0 이상의 정수인지 검증하는 내부 헬퍼 함수 (NaN, 소수, 음수 차단)
