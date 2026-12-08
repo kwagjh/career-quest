@@ -51,3 +51,13 @@ main {
 .quest-card.completed h3 {
   text-decoration: line-through;
 }
+
+.filters {
+  display: flex;
+  gap: 8px;
+}
+
+.filters button[aria-pressed="true"] {
+  font-weight: bold;
+  outline: 2px solid #1f2933;
+}
