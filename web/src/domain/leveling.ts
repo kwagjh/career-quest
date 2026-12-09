@@ -1,4 +1,4 @@
-import type { Character, Quest } from "./types.js";
+import type { Character, Quest } from "./types";
 
 export const XP_PER_LEVEL = 100;
 

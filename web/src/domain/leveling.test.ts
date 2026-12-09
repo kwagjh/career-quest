@@ -3,8 +3,8 @@ import {
   calculateLevel,
   xpToNextLevel,
   applyQuestCompletion,
-} from "./leveling.js";
-import type { Character, Quest } from "./types.js";
+} from "./leveling";
+import type { Character, Quest } from "./types";
 
 describe("calculateLevel", () => {
   it("1. 0XP는 1레벨이다", () => {
